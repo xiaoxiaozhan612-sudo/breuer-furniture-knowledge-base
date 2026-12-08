@@ -1,5 +1,7 @@
 # 布劳耶早期钢管家具设计专题知识库（1925—1930）
+## 在线展示
 
+[点击查看彩色三维知识图谱](https://xiaoxiaozhan612-sudo.github.io/breuer-furniture-knowledge-base/%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9/graph3d.html)
 本项目为《设计史论》课程作业，整理马塞尔·布劳耶早期钢管家具的作品、人物、材料、机构与制造商关系，为专题研究提供可追溯的资料。
 
 ## 研究问题与范围
